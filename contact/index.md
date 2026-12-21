@@ -9,11 +9,10 @@ nav:
 
 We welcome inquiries from prospective students, collaborators, and anyone interested in our work. Whether you'd like to discuss a research question, explore a possible collaboration, or learn more about joining the group, please get in touch using the details below.
 
-Faculty of Medicine, Health and Life Science,
-Swansea University Medical School, 
-Singleton campus
-Swansea, 
-SA2 8PP
+Faculty of Medicine, Health and Life Science  
+Swansea University Medical School  
+Singleton Campus  
+Swansea, SA2 8PP  
 UK
 
 {%
