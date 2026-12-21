@@ -30,4 +30,10 @@ footer.background {
   min-height: 21vw;
 }
 
+@media (max-width: 700px) {
+  footer.background:before {
+    background-position: 100% 50%;
+  }
+}
+
 /*# sourceMappingURL=background.css.map */
