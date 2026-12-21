@@ -17,6 +17,10 @@ phd:
 undergrad:
   icon: fa-solid fa-user-graduate
   description: Undergraduate Student
+  
+research-assistant:
+  icon: fa-solid fa-people-group
+  description: Community Research Assistant
 
 programmer:
   icon: fa-solid fa-code
