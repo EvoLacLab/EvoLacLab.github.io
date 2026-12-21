@@ -42,7 +42,8 @@ UK
 {%
   include button.html
   type="address"
-  tooltip="Our location on Google Maps for easy navigation<br/>"
+  tooltip="Our location on Google Maps for easy navigation<br/>  
+   "
   link="https://maps.app.goo.gl/rdqzoXXCcDZ1ujUX6"
 %}
 
