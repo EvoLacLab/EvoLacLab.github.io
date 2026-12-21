@@ -28,7 +28,7 @@ UK
   include button.html
   type="email"
   text="MilkINESS UK Study Team<br/>  
-  "milkinessuk@swansea.ac.uk"
+  milkinessuk@swansea.ac.uk"
   link="MilkINESSUK@swansea.ac.uk"
 %}
 {% comment %}
