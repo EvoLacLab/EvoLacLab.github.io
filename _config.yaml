@@ -3,7 +3,9 @@ title: EvoLac LAB
 subtitle: Evolutionary Lactation Lab
 description: The Evolutionary Lactation Lab studies the evolution of lactation across species, combining comparative biology with collaborations at zoos and conservation organizations to advance our understanding of milk composition and mammalian reproduction.
 header: images/header.jpg
+header-dark: false
 footer: images/footer.jpg
+footer-dark: false
 proofer: false
 
 # site social media and other links
