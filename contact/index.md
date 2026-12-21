@@ -7,15 +7,13 @@ nav:
 
 # {% include icon.html icon="fa-regular fa-envelope" %}Contact
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+We welcome inquiries from prospective students, collaborators, and anyone interested in our work. Whether you'd like to discuss a research question, explore a possible collaboration, or learn more about joining the group, please get in touch using the details below.
 
 {%
   include button.html
   type="email"
-  text="jane@smith.com"
-  link="jane@smith.com"
+  text="Dr. Laura Galante"
+  link="laura.galante@swansea.ac.uk"
 %}
 {%
   include button.html
@@ -27,7 +25,7 @@ nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
   include button.html
   type="address"
   tooltip="Our location on Google Maps for easy navigation"
-  link="https://www.google.com/maps"
+  link="https://www.google.it/maps/place/Swansea+Medicine/@51.6083468,-3.9834003,20.67z/data=!3m1!5s0x486e8b31ae178171:0x34a3b442458ea69e!4m6!3m5!1s0x486e8b31c0991041:0x9f6a8e0d34d9cc40!8m2!3d51.6083781!4d-3.9831889!16s%2Fm%2F0465j4k?hl=it&authuser=0&entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
 %}
 
 {% include section.html %}
