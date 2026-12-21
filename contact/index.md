@@ -11,11 +11,11 @@ We welcome inquiries from prospective students, collaborators, and anyone intere
 
 **Looking for a job? See our [open positions]({{ 'join/' | relative_url }})**.
 
-**Faculty of Medicine, Health and Life Science  
+Faculty of Medicine, Health and Life Science  
 Swansea University Medical School  
 Singleton Campus  
 Swansea, SA2 8PP  
-UK**
+UK
 
 {%
   include button.html
