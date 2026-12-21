@@ -21,11 +21,11 @@ At the same time, driven by the goal to improve the breastfeeding support for mo
 
 Finally, we compare our human findings with our unique comparative model: the Asian elephant, an endangered species that shares many life-history traits with humans and suffers high rates of calf mortality. Beyond serving as a scientific model, our team has developed a deep appreciation for these animals and actively contributes to research relevant to their welfare and conservation. 
 
-Visit our research page to read about our previous research and findings that led to the group research vision and mission.
+Visit our publications page to read about our previous research and findings that led to the group research vision and mission.
 
 {%
   include button.html
-  link="research"
+  link="publications"
   text="See our publications"
   icon="fa-solid fa-arrow-right"
   flip=true
@@ -37,8 +37,8 @@ Visit our research page to read about our previous research and findings that le
 {%
   include feature.html
   image="images/photo.jpg"
-  link="research"
-  title="Our Research"
+  link="publications"
+  title="Our Pulications"
   text=text
 %}
 
