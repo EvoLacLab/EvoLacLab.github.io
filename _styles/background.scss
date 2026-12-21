@@ -19,3 +19,15 @@
   opacity: 0.25;
   z-index: -1;
 }
+header.background:before,
+footer.background:before {
+  opacity: 1;
+}
+
+footer.background:before {
+  background-position: 0% 50%;
+}
+
+footer.background {
+  min-height: 21vw;
+}
