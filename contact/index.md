@@ -20,7 +20,7 @@ UK
 {%
   include button.html
   type="email"
-  text="Dr. Laura Galante  
+  text="Dr. Laura Galante<br/>  
   laura.galante@swansea.ac.uk"
   link="laura.galante@swansea.ac.uk"
 %}
