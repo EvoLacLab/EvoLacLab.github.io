@@ -42,9 +42,9 @@ UK
 {%
   include button.html
   type="address"
+  text="Swansea University<br/>View on Google Maps"
   target="_blank"
-  tooltip="Our location on Google Maps for easy navigation<br/>  
-    "
+  tooltip="Our location on Google Maps for easy navigation>"
   link="https://maps.app.goo.gl/rdqzoXXCcDZ1ujUX6"
 %}
 
