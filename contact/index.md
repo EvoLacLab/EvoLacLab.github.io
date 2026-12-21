@@ -88,6 +88,6 @@ consectetur adipiscing elit
 sed do eiusmod tempor
 {% endcapture %}
 
-{% endcomment %}
-
 {% include cols.html col1=col1 col2=col2 col3=col3 %}
+
+{% endcomment %}
