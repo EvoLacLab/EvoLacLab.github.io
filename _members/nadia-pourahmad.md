@@ -4,6 +4,8 @@ image: images/nadia-pourahmad.jpg
 role: research-assistant
 description: Community Research Assistant
 affiliation: Swansea University
+links:
+  email: nadia.pourhmad@swansea.ac.uk
 ---
 
 Nadia began her career in Iran, where she built a strong foundation in laboratory-based food science and public health research, with experience in food microbiology, evidence evaluation, data analysis and quality assurance. She later worked at an international company in data and marketing, broadening her analytical skills and her understanding of data-driven approaches.
