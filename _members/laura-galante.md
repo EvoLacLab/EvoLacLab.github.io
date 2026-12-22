@@ -10,6 +10,7 @@ links:
   email: laura.galante@swansea.ac.uk
   orcid: 0000-0002-6190-7955
   google-scholar: dtLQ_YoAAAAJ
+  linkedin: laura-galante-1aa51b76
 ---
 
 Laura Galante, PhD, is a Lecturer in Human Physiology at Swansea University and Head of the Evolutionary Lactation Lab. She holds a PhD in Biomedical Science from the University of Auckland (New Zealand), an MSc in Biology Applied to Nutritional Science from Università degli Studi di Milano, and a BSc in Biology from Università degli Studi di Trieste (Italy).
