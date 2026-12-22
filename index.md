@@ -38,7 +38,7 @@ Visit our publications page to read about our previous research and findings tha
   include feature.html
   image="images/photo.jpg"
   link="publications"
-  title="Our Pulications"
+  title="Research Vision"
   text=text
 %}
 
